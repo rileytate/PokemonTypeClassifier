@@ -1,0 +1,30 @@
+Pokemon,Actual Types,Predicted Types,Correct
+Exeggutor,"grass, psychic",flying,False
+Grimer,poison,poison,True
+Psyduck,water,fire,False
+Beedrill,"bug, poison",water,False
+Lickitung,normal,normal,True
+Hitmonlee,fighting,normal,False
+Oddish,"grass, poison",poison,False
+Wigglytuff,normal,normal,True
+Drowzee,psychic,psychic,True
+Kakuna,"bug, poison",ground,False
+Gyarados,"flying, water",water,False
+Raichu,electric,fire,False
+Charmander,fire,fire,True
+Goldeen,water,water,True
+Ivysaur,"grass, poison",poison,False
+Electabuzz,electric,psychic,False
+Pidgey,"flying, normal",normal,False
+Dragonite,"dragon, flying",fire,False
+Vulpix,fire,fire,True
+Mew,psychic,normal,False
+Farfetchd,"flying, normal",ground,False
+Horsea,water,water,True
+Marowak,ground,water,False
+Ninetales,fire,fire,True
+Rhydon,"ground, rock",water,False
+Lapras,"ice, water",water,False
+Diglett,ground,ground,True
+Kingler,water,fire,False
+Nidorino,poison,poison,True

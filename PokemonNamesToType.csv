@@ -35,7 +35,7 @@ id,name,type1,type2
 33,Electrode,electric,
 34,Exeggcute,grass,psychic
 35,Exeggutor,grass,psychic
-36,Farfetch'd,normal,flying
+36,Farfetchd,normal,flying
 37,Fearow,normal,flying
 38,Flareon,fire,
 39,Gastly,ghost,poison
@@ -48,7 +48,7 @@ id,name,type1,type2
 46,Golem,rock,ground
 47,Graveler,rock,ground
 48,Grimer,poison,
-49,Growthlithe,fire,
+49,Growlithe,fire,
 50,Gyarados,water,flying
 51,Haunter,ghost,poison
 52,Hitmonchan,fighting,
@@ -56,7 +56,7 @@ id,name,type1,type2
 54,Horsea,water,
 55,Hypno,psychic,
 56,Ivysaur,grass,poison
-57,Jiggypuff,normal,
+57,Jigglypuff,normal,
 58,Jolteon,electric,
 59,Jynx,ice,psychic
 60,Kabuto,rock,water
@@ -83,6 +83,7 @@ id,name,type1,type2
 81,Mew,psychic,
 82,Mewtwo,psychic,
 83,Moltres,fire,flying
+84,MrMime,psychic,
 84,Mr. Mime,psychic,
 85,Muk,poison,
 86,Nidoking,poison,ground
@@ -91,7 +92,7 @@ id,name,type1,type2
 89,NidoranGIRL,poison,
 90,Nidorina,poison,
 91,Nidorino,poison,
-92,Ninetails,fire,
+92,Ninetales,fire,
 93,Oddish,grass,poison
 94,Omanyte,rock,water
 95,Omastar,rock,water

@@ -1,0 +1,5 @@
+Overall Exact-Match Accuracy: 37.93%
+Single-Type Accuracy: 61.11%
+Dual-Type Accuracy: 0.00%
+Micro F1: 0.4638
+Macro F1: 0.2277
