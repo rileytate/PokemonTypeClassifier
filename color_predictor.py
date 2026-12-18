@@ -1,9 +1,3 @@
-# step 1 instal required libraries
-# 
-
-# step 2 extract prominant color features
-
-# step 3
 from datasets import load_dataset, Image
 import albumentations as A
 from PIL import Image

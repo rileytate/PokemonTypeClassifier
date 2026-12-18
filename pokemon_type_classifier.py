@@ -302,11 +302,6 @@ print(distribution)
 train_transform = transforms.Compose([
     transforms.Resize((256, 256)),
     transforms.RandomHorizontalFlip(p=0.5),
-    # transforms.ColorJitter(
-    #     brightness=0.2,
-    #     contrast=0.2,
-    #     saturation=0.2
-    # ),
     transforms.ToTensor()
 ])
 
@@ -499,13 +494,6 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
     factor=0.5,
     patience=3
 )
-
-# criterion = nn.BCEWithLogitsLoss()
-
-# optimizer = optim.Adam(
-#     model.parameters(),
-#     lr=0.001
-# )
 
 # -----------------------------------------------------------------------------------------------------------
 #                                   TRAINING FUNCTION
@@ -1104,7 +1092,8 @@ print(f"Accuracy (%): {dual_accuracy * 100:.2f}%")
 #                                   INDIVIDUAL TYPE F1 SCORES
 # -----------------------------------------------------------------------------------------------------------
 
-precision, recall, f1, support = precision_recall_fscore_support( #CHANGED THIS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! all_actual -> val_actual
+# Change these parameters if running validation or testing
+precision, recall, f1, support = precision_recall_fscore_support(
     val_actual,
     val_predicted,
     average=None,
@@ -1143,14 +1132,14 @@ type_metrics.to_csv(
 #                                   OVERALL F1 SCORES
 # -----------------------------------------------------------------------------------------------------------
 
-micro_f1 = f1_score( #----------------------------------------------------val & all --------------------
+micro_f1 = f1_score(
     val_actual,
     val_predicted,
     average="micro",
     zero_division=0
 )
 
-macro_f1 = f1_score( # -------------------------------------------------- val & all ---------------------------
+macro_f1 = f1_score(
     val_actual,
     val_predicted,
     average="macro",
